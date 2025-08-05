@@ -1,0 +1,503 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      color: #fff;
+      background-color: #042623;
+    }
+
+
+    header {
+      position: fixed;
+      width: 100%;
+      padding: 20px 60px;
+      background: #111;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;  
+      z-index: 1000;
+    }
+    header::-webkit-scrollbar {
+      background-color: #f2f2f2;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 40px;
+      height: 40px;
+    }
+
+    .logo-text {
+      font-size: 24px;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      position: relative;
+      text-transform: uppercase;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      color: #c8a96a;
+    }
+
+    nav ul li a.active::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 2px;
+      background: #c8a96a;
+      left: 0;
+      bottom: -5px;
+    }
+    select{
+      position: absolute;
+      display: none;
+      border: 1px solid #000;
+      background-color: #f2f2f2;
+    }
+    select:hover{
+      display: block;
+    }
+
+    .book-btn {
+  
+      background-color: #e67e22 ;
+      color: #000;
+      padding: 10px 20px;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      text-transform: uppercase;
+    }
+
+
+    #link{
+      text-decoration: none;
+      color: #000;
+    }
+    .book-btn:hover {
+      background-color:#d35400 ;
+      color: #fff;
+    }
+
+    .book-btn:hover {
+      background-color:#d35400 ;
+      color: #fff;
+    }
+
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.hp{
+    width: 600px;
+    position: relative;
+    top: 100px;
+    margin: auto;
+}
+.hp h1{
+    font-size: 36px;
+    text-align: center;
+}
+p{
+  text-align: center;
+}
+span{
+  color: #e1c58c;
+}
+.chef-section {
+    position: relative;
+    top:100px ;
+  display: flex;
+  justify-content: center;
+  background-color: #042623;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.chef {
+  background: #08413c;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 200px;
+  transition: transform 0.3s ease;
+}
+
+.chef:hover {
+  transform: translateY(-10px);
+}
+
+.chef img {
+  width: 100%;
+  height: auto;
+  border-radius: 45%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.chef p {
+  font-size: 16px;
+  color: #f2f2f2;
+}
+
+.chef-highlight {
+  background-color: #072926;
+  color: #fff;
+  padding: 100px 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container1 {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.content-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.chef-text {
+  flex: 1 1 50%;
+}
+
+.sub-heading {
+  font-size: 14px;
+  color: #e1c58c;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.chef-text h2 {
+  font-size: 32px;
+  line-height: 1.4;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.chef-bio strong {
+  display: block;
+  color: #e1c58c;
+  font-size: 15px;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.chef-bio p {
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.btn-outline {
+  display: inline-block;
+  border: 1px solid #e1c58c;
+  color: #e1c58c;
+  padding: 10px 20px;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background-color: #e1c58c;
+  color: #042623;
+}
+
+.bottom-image img {
+  width: 200px;
+  border-radius: 20px;
+  margin-top: 40px;
+}
+
+.chef-image {
+  flex: 1 1 40%;
+  text-align: center;
+}
+
+.image-wrapper {
+  position: relative;
+  display: inline-block;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.image-wrapper img {
+  width: 300px;
+  height: auto;
+  border-radius: 50%;
+  border: 6px solid #e1c58c;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: -15px;
+  background: #e1c58c;
+  color: #042623;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 50%;
+  width: 90px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1.2;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+
+/* Container and Base */
+.our-team-section {
+  background-color: #042623;
+  color: #fff;
+  padding: 80px 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Section Title */
+.title-box.centered {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.title-box .subtitle span {
+  color: #e1c58c;
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.title-box h2 {
+  font-size: 36px;
+  margin-top: 10px;
+}
+
+/* Team Grid Layout */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* Individual Member */
+.team-member {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Image Box with Hover */
+.image-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 120px 120px 0 0;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.4s ease;
+  display: block;
+}
+
+.team-member:hover .image-wrapper img {
+  transform: scale(1.1);
+}
+
+/* Social Icons Overlay */
+.social-icons {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 12px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.team-member:hover .social-icons {
+  opacity: 1;
+}
+
+.social-icons a {
+  color: #042623;
+  background-color: #e1c58c;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+  background: #fff;
+  color: #042623;
+}
+
+/* Name and Text */
+.team-member h4 {
+  margin-top: 20px;
+  font-size: 18px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.position {
+  display: block;
+  color: #e1c58c;
+  font-size: 13px;
+  margin: 6px 0;
+}
+
+.team-member p {
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.footer {
+  background-color: #111;
+  color: #ddd;
+  padding: 60px 20px 30px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-container9 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  flex: 1 1 220px;
+  min-width: 220px;
+}
+
+.footer-logo {
+  width: 140px;
+  margin-bottom: 15px;
+}
+
+.footer-section h4 {
+  color: #fff;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.footer-section p,
+.footer-section a,
+.footer-section li {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  color: #e67e22;
+  transition: 0.3s;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color: #fff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #e67e22;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.footer-bottom a {
+  color: #e67e22;
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+}

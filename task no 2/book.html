@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+    <style>
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      color: #fff;
+      background-color: #042623;
+    }
+
+
+        .reservation-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.container4 {
+  max-width: 1200px;
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  box-shadow: 0 0 15px rgba(0,0,0,0.05);
+  border-radius: 10px;
+  overflow: hidden;
+  justify-content: space-between;
+}
+
+.form-col, .image-col {
+  flex: 1;
+  min-width: 300px;
+}
+
+.form-wrapper {
+  padding: 40px 30px;
+  background-color: #032e2a;
+}
+
+.title-box {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.title-box .subtitle span {
+  text-transform: uppercase;
+  font-size: 14px;
+  color: #e67e22;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.title-box .pen {
+  font-size: 32px;
+  margin-top: 10px;
+}
+
+.request-info {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.request-info a {
+  color: #e67e22;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.reservation-form input,
+.reservation-form select,
+.reservation-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+  background: #fff;
+}
+
+.form-row input,
+.form-row select {
+  flex: 1;
+  min-width: 150px;
+}
+
+.reservation-form input:focus,
+.reservation-form select:focus,
+.reservation-form textarea:focus {
+  border-color: #e67e22;
+}
+
+.reservation-form .btn {
+  padding: 14px;
+  background-color: #e67e22;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reservation-form .btn:hover {
+  background-color: #d35400;
+}
+
+.image-e {
+  height: 100%;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  min-height: 500px;
+}
+.back {
+  text-decoration: none;
+  background: #032e2a;
+  padding: 10px 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin: 0px 300px 80px;
+  color: #ccc;
+}
+.back :hover{
+  background: #0e3e39;
+  color: #faf4f4;
+  cursor: pointer;
+  transition: 1s;
+}
+
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+  }
+}
+
+    </style>
+</head>
+<body>
+    <section class="reservation-section">
+  <div class="container4">
+    <div class="row">
+      <div class="form-col">
+        <div class="form-wrapper">
+          <div class="title-box">
+            <div class="subtitle"><span>Online Reservation</span></div>
+            <h2 class="pen">Book A Table</h2>
+            <div class="request-info">
+              Booking request <a href="#">+88-123-123456</a> or fill out the order form
+            </div>
+          </div>
+
+          <form class="reservation-form">
+            <div class="form-row">
+              <input type="text" placeholder="Your Name" required>
+              <input type="text" placeholder="Phone Number" required>
+            </div>
+            <div class="form-row">
+              <select required>
+                <option disabled selected>Guests</option>
+                <option>1 Person</option>
+                <option>2 Person</option>
+                <option>3 Person</option>
+                <option>4 Person</option>
+                <option>5 Person</option>
+                <option>6 Person</option>
+              </select>
+              <input type="date" required>
+              <select required>
+                <option disabled selected>Time</option>
+                <option>08 : 00 am</option>
+                <option>09 : 00 am</option>
+                <option>10 : 00 am</option>
+                <option>11 : 00 am</option>
+                <option>12 : 00 pm</option>
+                <option>01 : 00 pm</option>
+                <option>02 : 00 pm</option>
+                <option>03 : 00 pm</option>
+                <option>04 : 00 pm</option>
+                <option>05 : 00 pm</option>
+                <option>06 : 00 pm</option>
+                <option>07 : 00 pm</option>
+                <option>08 : 00 pm</option>
+                <option>09 : 00 pm</option>
+              </select>
+            </div>
+            <textarea placeholder="Message" rows="4" required></textarea>
+            <button type="submit" class="btn">Book a Table</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="image-col">
+        <div class="image-e" style="background-image: url('picture.png');"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<a href="index.html" class="back"><button class="back">Back to Home</button></a>
+</body>
+</html>
